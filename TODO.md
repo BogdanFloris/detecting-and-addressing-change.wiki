@@ -1,4 +1,3 @@
-# TODO:
 * Experiments with shifting embedding space:
 1. Take on batch a shift it continuously
 2. Shift a whole stream continuously
